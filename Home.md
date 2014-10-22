@@ -16,3 +16,7 @@ The city I am referring to is San Francisco of course. I was shocked to find out
 * **foggy** - Holds one of three possible values describing whether or not San Francisco is foggy. Yes - The city is foggy. No - The city is foggy. Probably - Not really sure, but the city is probably foggy. 
 * **hour** - A value between 0 and 23 indicating the 0 based index of the hour.
 8 **updated_at** - The last time this value was updated (in Pacific Standard Time)
+
+## Current Forecast
+You can also get the forecast filtered to the current hour via `http://isitfoggyinsanfrancisco.com/forecast/current`. The structure returned will be identical to a single element of the forecast array.
+
