@@ -20,3 +20,8 @@ The city I am referring to is San Francisco of course. I was shocked to find out
 ## Current Forecast
 You can also get the forecast filtered to the current hour via `http://isitfoggyinsanfrancisco.com/forecast/current`. The structure returned will be identical to a single element of the forecast array.
 
+## JSONP
+
+Both of the above endpoints can work with JSONP. Simply pass a callback parameter in the URL, like so:
+`http://isitfoggyinsanfrancisco.com/forecast?callback=` or `http://isitfoggyinsanfrancisco.com/forecast/current?callback=`
+
