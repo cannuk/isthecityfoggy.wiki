@@ -17,11 +17,5 @@ The city I am referring to is San Francisco of course. I was shocked to find out
 * **hour** - A value between 0 and 23 indicating the 0 based index of the hour.
 8 **updated_at** - The last time this value was updated (in Pacific Standard Time)
 
-## Current Forecast
-You can also get the forecast filtered to the current hour via `http://isitfoggyinsanfrancisco.com/forecast/current`. The structure returned will be identical to a single element of the forecast array.
-
-## JSONP
-
-Both of the above endpoints can work with JSONP. Simply pass a callback parameter in the URL, like so:
-`http://isitfoggyinsanfrancisco.com/forecast?callback=` or `http://isitfoggyinsanfrancisco.com/forecast/current?callback=`
-
+## Forecast Current
+`http://isitfoggyinsanfrancisco.come/forecast/current` - This endpoint provides identical output to `/forecast` but it limits the results to the current hour.
