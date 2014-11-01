@@ -30,4 +30,10 @@ or for the current forecast:
 ```
 http://isitfoggyinsanfrancisco.com/forecast/current?callback=<CALLBACKNAME>
 ```
+
+## Thanks
+
+Isthecityfoggy uses the [Colorscore](https://github.com/quadule/colorscore) and [RMagick](https://github.com/rmagick/rmagick) gems. In fact, they do most of the hard work.
+
+Also, if you do end up using this API please let me know! I originally made it for a portion of my personal site ([sean.neden.name](http://sean.neden.name)) so I would love to know about any other uses for it.
   
