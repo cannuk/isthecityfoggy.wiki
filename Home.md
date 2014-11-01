@@ -15,7 +15,19 @@ The city I am referring to is San Francisco of course. I was shocked to find out
 ### Attributes
 * **foggy** - Holds one of three possible values describing whether or not San Francisco is foggy. Yes - The city is foggy. No - The city is foggy. Probably - Not really sure, but the city is probably foggy. 
 * **hour** - A value between 0 and 23 indicating the 0 based index of the hour.
-8 **updated_at** - The last time this value was updated (in Pacific Standard Time)
+* **updated_at** - The last time this value was updated (in Pacific Standard Time)
 
 ## Forecast Current
 `http://isitfoggyinsanfrancisco.come/forecast/current` - This endpoint provides identical output to `/forecast` but it limits the results to the current hour.
+
+## JSONP
+
+Of course an API like this is only useful if you can use it. Both of the above endpoints also work with JSONP. To use JSONP, all you need to do is add your callback name as a query string parameter called ```callback``` like so:
+```
+http://isitfoggyinsanfrancisco.com/forecast?callback=<CALLBACKNAME>
+```
+or for the current forecast:
+```
+http://isitfoggyinsanfrancisco.com/forecast/current?callback=<CALLBACKNAME>
+```
+  
