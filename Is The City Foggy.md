@@ -1,5 +1,3 @@
-# Is The City Foggy
-
 The city I am referring to is San Francisco of course. I was shocked to find out that of all the weather API's out there, none could answer the simple question of was our fair city covered in a layer of fog. I did however find out that <a href="http://sfgate.com">SF Gate</a> had an animated image of the forecast for fog over a 24 hour period. So, using a few gems, I was able to pick apart the animated gif of the forecast frame by frame and provide a JSON based api. The API has 2 endpoints, described below:
 
 ## Forecast
